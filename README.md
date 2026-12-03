@@ -1,6 +1,3 @@
-Copy everything below into `MANOJ9902/MANOJ9902/README.md`:
-
-```markdown
 # Hi, I'm Manoj Kumar R
 
 **AI Engineer & LLM Architect** · Bengaluru, India · Open to work
@@ -121,4 +118,3 @@ Dayananda Sagar University, Bengaluru · 2021 – 2025
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MANOJ9902&theme=radical" alt="Repos per language" height="180" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MANOJ9902&theme=radical" alt="Commits per language" height="180" />
 </p>
-```
